@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reluma – Neues Licht aus altem Wachs</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #fdf6ec;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #f4c542, #ffdf7e);
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .step {
+            background: #fff3cd;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        button {
+            background: #f4c542;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #e0b030;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Reluma ♻️🕯️</h1>
+    <p>Neues Licht aus altem Wachs</p>
+</header>
+
+<section>
+    <div class="box">
+        <h2>Wer wir sind</h2>
+        <p>Reluma ist eine Schülerfirma, die Kerzenreste sammelt und daraus neue, nachhaltige Kerzen herstellt. 
+        Unser Ziel ist es, Ressourcen zu schonen und aktiv zum Umweltschutz beizutragen.</p>
+    </div>
+
+    <div class="box">
+        <h2>So funktioniert's</h2>
+        <div class="steps">
+            <div class="step">🔄 Kerzenreste sammeln</div>
+            <div class="step">🔥 Wachs einschmelzen</div>
+            <div class="step">🧼 Reinigen & filtern</div>
+            <div class="step">🕯️ Neue Kerzen gießen</div>
+        </div>
+    </div>
+
+    <div class="box">
+        <h2>Warum Reluma?</h2>
+        <p>Jedes Jahr werden große Mengen Kerzenreste entsorgt. 
+        Wir geben dem Wachs ein zweites Leben und schaffen nachhaltige Produkte mit Mehrwert.</p>
+    </div>
+
+    <div class="box">
+        <h2>Kontakt</h2>
+        <p>Du möchtest Kerzenreste spenden oder unsere Produkte kaufen?</p>
+        <button onclick="alert('Kontaktiere uns über eure Schuladresse oder Instagram!')">
+            Jetzt Kontakt aufnehmen
+        </button>
+    </div>
+</section>
+
+<footer>
+    © 2026 Reluma – Schülerfirma für nachhaltige Kerzen
+</footer>
+
+</body>
+</html>
